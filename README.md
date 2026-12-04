@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Telegram%20Bot%20Developer%20|%20Web%20Developer&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=App%20Developer%20|%20Web%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=55&descSize=18" />
 
 <a href="https://github.com/Whiziy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=Telegram+Bot+Developer+%F0%9F%A4%96;Website+%26+Web+App+Builder+%F0%9F%8C%90;I+turn+ideas+into+working+bots;Let's+connect+%26+collaborate+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=App+Developer+%F0%9F%93%B1;Web+Developer+%F0%9F%8C%90;Telegram+Bot+Developer+%F0%9F%A4%96;I+turn+ideas+into+working+products;Let's+connect+%26+collaborate+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,10 +14,9 @@
 
 ```yaml
 name: Whiziy
-role: Software Engineering
+role: Software Engineer
 location: Indonesia
-focus: Telegram Bot Development, Website Development
-fun_fact: "Always debugging life one commit at a time"
+focus: App Development
 ```
 
 <br/>
@@ -26,9 +25,12 @@ fun_fact: "Always debugging life one commit at a time"
 
 <div align="center">
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -46,7 +48,6 @@ fun_fact: "Always debugging life one commit at a time"
 <div align="center">
 
 <img width="500" src="https://ghstats.dev/api/card?username=Whiziy&theme=radical" />
-
 
 <br/>
 
