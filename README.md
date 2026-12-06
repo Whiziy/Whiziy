@@ -47,12 +47,13 @@ focus: App Development
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Whiziy&show_icons=true&theme=radical&hide_border=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Whiziy&layout=compact&theme=radical&hide_border=true" />
+<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/3-stats.svg" />
+<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/2-most-commit-language.svg" />
 
 <br/>
 
-<img width="700" src="https://github-readme-activity-graph.vercel.app/graph?username=Whiziy&theme=radical&bg_color=0D1117&color=FF0000&line=FF0000&point=ffffff&hide_border=true" />
+<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/0-profile-details.svg" />
+<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/1-repos-per-language.svg" />
 
 </div>
 
