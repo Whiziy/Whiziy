@@ -1,18 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=App%20Developer%20|%20Web%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=55&descSize=18" width="100%" />
+<img src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/neofetch.svg" alt="neofetch" width="780" />
 
-<img src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/typing.svg" alt="Typing" width="600" />
 </div>
-
-## 🧑‍💻 About Me
-
-```yaml
-name: Whiziy
-role: Software Engineer
-location: Indonesia
-focus: App Development
-```
 
 ## 🛠️ Tech Stack
 
@@ -63,7 +53,5 @@ focus: App Development
 <br/><br/>
 
 <img src="https://count.getloli.com/get/@Whiziy?theme=moebooru" alt="Visitor Count" width="400" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
 
 </div>
