@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=App%20Developer%20|%20Web%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=App%20Developer%20|%20Web%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=55&descSize=18" width="100%" />
 
 <a href="https://github.com/Whiziy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=App+Developer+%F0%9F%93%B1;Web+Developer+%F0%9F%8C%90;Telegram+Bot+Developer+%F0%9F%A4%96;I+turn+ideas+into+working+products;Let's+connect+%26+collaborate+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0000&center=true&vCenter=true&width=600&height=40&lines=App+Developer+%F0%9F%93%B1;Web+Developer+%F0%9F%8C%90;Telegram+Bot+Developer+%F0%9F%A4%96;I+turn+ideas+into+working+products;Let's+connect+%26+collaborate+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 </div>
-
-<br/>
 
 ## 🧑‍💻 About Me
 
@@ -18,8 +16,6 @@ role: Software Engineer
 location: Indonesia
 focus: App Development
 ```
-
-<br/>
 
 ## 🛠️ Tech Stack
 
@@ -41,21 +37,17 @@ focus: App Development
 
 </div>
 
-<br/>
-
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/0-profile-details.svg" />
+</p>
 
-<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/3-stats.svg" />
-<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/2-most-commit-language.svg" />
-
-<br/>
-
-<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/0-profile-details.svg" />
-<img height="180" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/1-repos-per-language.svg" />
-
-</div>
+<p align="center">
+  <img width="32%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/3-stats.svg" />
+  <img width="32%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/2-most-commit-language.svg" />
+  <img width="32%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/1-repos-per-language.svg" />
+</p>
 
 ## 🌐 Connect With Me
 
@@ -65,16 +57,10 @@ focus: App Development
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/whizyv2)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fadillah81109@gmail.com)
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="https://count.getloli.com/get/@Whiziy?theme=moebooru" alt="Visitor Count" width="400" />
 
-<div align="center">
-
-<br/>
-
-<img src="https://count.getloli.com/get/@Whiziy?theme=moebooru" alt="Visitor Count" width="500" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
 
 </div>
