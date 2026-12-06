@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="50" viewBox="0 0 600 50">
+  <style>
+    text { font: 600 22px 'Fira Code', monospace; fill: #ff3b3b; text-anchor: middle; opacity: 0; }
+  </style>
+  <text x="300" y="32">App Developer 📱
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="0s" repeatCount="indefinite"/>
+  </text>
+  <text x="300" y="32">Web Developer 🌐
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="4s" repeatCount="indefinite"/>
+  </text>
+  <text x="300" y="32">Telegram Bot Developer 🤖
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+  </text>
+  <text x="300" y="32">Let's connect &amp; collaborate 🚀
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="12s" repeatCount="indefinite"/>
+  </text>
+</svg>
