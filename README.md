@@ -49,6 +49,12 @@ focus: App Development
   <img width="32%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/1-repos-per-language.svg" />
 </p>
 
+## 🎮 Contribution Activity
+
+<p align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
+</p>
+
 ## 🌐 Connect With Me
 
 <div align="center">
