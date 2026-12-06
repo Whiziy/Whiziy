@@ -39,7 +39,7 @@
 ## 🎮 Contribution Activity
 
 <p align="center">
-  <img width="98%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
+  <img width="98%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/bomberman.svg" alt="Bomberman Contribution Graph" />
 </p>
 
 ## 🌐 Connect With Me
