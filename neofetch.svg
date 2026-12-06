@@ -54,8 +54,6 @@
     <text x="440" y="210" opacity="0"><tspan class="k">Focus</tspan>     : App Development<set attributeName="opacity" to="1" begin="2.3s" fill="freeze"/></text>
     <text x="440" y="230" opacity="0"><tspan class="k">Languages</tspan> : Dart, JS, TS, PHP, Py<set attributeName="opacity" to="1" begin="2.5s" fill="freeze"/></text>
     <text x="440" y="250" opacity="0"><tspan class="k">Frameworks</tspan>: Flutter, Next, Node<set attributeName="opacity" to="1" begin="2.7s" fill="freeze"/></text>
-    <text x="440" y="270" opacity="0"><tspan class="k">Building</tspan>  : Apps, Web, TG Bots<set attributeName="opacity" to="1" begin="2.9s" fill="freeze"/></text>
-    <text x="440" y="290" opacity="0"><tspan class="k">Contact</tspan>   : t.me/whizyv2<set attributeName="opacity" to="1" begin="3.1s" fill="freeze"/></text>
   </g>
 
   <g opacity="0">
