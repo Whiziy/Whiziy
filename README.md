@@ -2,10 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Whiziy%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=App%20Developer%20|%20Web%20Developer%20|%20Telegram%20Bot%20Developer&descAlignY=55&descSize=18" width="100%" />
 
-<a href="https://github.com/Whiziy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0000&center=true&vCenter=true&width=600&height=40&lines=App+Developer+%F0%9F%93%B1;Web+Developer+%F0%9F%8C%90;Telegram+Bot+Developer+%F0%9F%A4%96;I+turn+ideas+into+working+products;Let's+connect+%26+collaborate+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
+<img src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/typing.svg" alt="Typing" width="600" />
 </div>
 
 ## 🧑‍💻 About Me
