@@ -72,5 +72,5 @@ for i, (label, slug, color) in enumerate(ITEMS):
     out.append('</g>')
 
 out.append("</svg>")
-open("techstack.svg", "w", encoding="utf-8").write("\n".join(out))
+open("techstack2.svg", "w", encoding="utf-8").write("\n".join(out))
 print("OK", len(ITEMS), "icons")
