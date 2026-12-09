@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/techstack.svg?v=2" alt="Tech Stack" />
+  <img width="100%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/techstack2.svg" alt="Tech Stack" />
 </p>
 
 ## 🚀 Featured Projects
