@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add techstack.svg
+          git add techstack2.svg
           git commit -m "update techstack card" || echo "no changes"
           git pull --rebase origin main
           git push
