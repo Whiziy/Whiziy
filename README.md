@@ -66,7 +66,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00d1a0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portofolio.anisuba.site/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fdlzz_gt)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/padill.png)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/whizyv2)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fadillah81109@gmail.com)
 
