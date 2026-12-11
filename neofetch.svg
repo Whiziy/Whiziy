@@ -26,19 +26,16 @@
 
   <text x="24" y="56" font-size="13" opacity="0"><tspan class="k">PS</tspan> C:\Users\whiziy&gt; fastfetch<set attributeName="opacity" to="1" begin="0.3s" fill="freeze"/></text>
 
-  <!-- Logo AtlasOS -->
-  <g transform="translate(128,80) scale(0.5595)">
-    <rect width="336" height="336" rx="36" fill="url(#bg)" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.5s" fill="freeze"/>
-    </rect>
+   <!-- Logo AtlasOS (tanpa background) -->
+  <g transform="translate(60,8) scale(0.97)">
     <polygon points="70,242 88,207 205,207 265,242" fill="#f0f5fc" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.4s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.4s" fill="freeze"/>
     </polygon>
     <polygon points="167,72 265,242 205,207 168,152" fill="url(#rp)" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.4s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.4s" fill="freeze"/>
     </polygon>
     <polygon points="167,72 112,170 158,170 168,152" fill="#ffffff" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.4s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.4s" fill="freeze"/>
     </polygon>
   </g>
 
