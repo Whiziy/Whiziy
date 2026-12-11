@@ -16,19 +16,6 @@
   <img width="100%" src="https://raw.githubusercontent.com/Whiziy/Whiziy/main/techstack2.svg" alt="Tech Stack" />
 </p>
 
-## 🚀 Featured Projects
-
-| Proyek | Deskripsi | Stack |
-|---|---|---|
-| **Anisuba** | Aplikasi nonton anime gratis tanpa iklan, 4.000+ unduhan | Flutter, Dart, MySQL |
-| **Landing Page Anisuba** | Landing page resmi dengan katalog dan unduhan APK | HTML, CSS, JS |
-| **WhizyHome** | Panel web untuk mengubah HP Android jadi home server (Termux) | Node.js, Fastify, SQLite |
-| **Anisuba REST API** | API katalog anime dengan 11 endpoint, API key berbayar via QRIS | Fastify, TypeScript, PostgreSQL, Redis |
-
-<p align="center">
-  <a href="https://portofolio.anisuba.site/#portofolio">Lihat detail semua proyek →</a>
-</p>
-
 ## 📊 GitHub Stats
 
 <p align="center">
