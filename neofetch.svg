@@ -1,8 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="90%">
+      <stop offset="0" stop-color="#3fa0ff"/>
+      <stop offset="1" stop-color="#1580ee"/>
+    </radialGradient>
+    <linearGradient id="rp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8ff"/>
+      <stop offset="1" stop-color="#cfdcf2"/>
+    </linearGradient>
+  </defs>
   <style>
     text { font-family: 'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,Menlo,'Courier New',monospace; fill: #c9d1d9; }
     .info { font-size: 13px; }
-    .k { fill: #4cc2ff; font-weight: bold; }
+    .k { fill: #3fa0ff; font-weight: bold; }
     .d { fill: #8b949e; }
   </style>
 
@@ -16,20 +26,20 @@
 
   <text x="24" y="56" font-size="13" opacity="0"><tspan class="k">PS</tspan> C:\Users\whiziy&gt; fastfetch<set attributeName="opacity" to="1" begin="0.3s" fill="freeze"/></text>
 
-  <!-- Logo: 4 panel ala Windows, muncul bergantian -->
-  <g>
-    <rect x="128" y="80" width="90" height="90" rx="4" fill="#4cc2ff" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.5s" fill="freeze"/>
+  <!-- Logo AtlasOS -->
+  <g transform="translate(128,80) scale(0.5595)">
+    <rect width="336" height="336" rx="36" fill="url(#bg)" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.5s" fill="freeze"/>
     </rect>
-    <rect x="226" y="80" width="90" height="90" rx="4" fill="#2b8fe0" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.5s" fill="freeze"/>
-    </rect>
-    <rect x="128" y="178" width="90" height="90" rx="4" fill="#2b8fe0" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.5s" fill="freeze"/>
-    </rect>
-    <rect x="226" y="178" width="90" height="90" rx="4" fill="#1b6fc2" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.5s" fill="freeze"/>
-    </rect>
+    <polygon points="70,242 88,207 205,207 265,242" fill="#f0f5fc" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.4s" fill="freeze"/>
+    </polygon>
+    <polygon points="167,72 265,242 205,207 168,152" fill="url(#rp)" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.4s" fill="freeze"/>
+    </polygon>
+    <polygon points="167,72 112,170 158,170 168,152" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.4s" fill="freeze"/>
+    </polygon>
   </g>
 
   <g class="info" xml:space="preserve">
@@ -46,9 +56,9 @@
     <rect x="440" y="248" width="22" height="12" fill="#ff5f56"/>
     <rect x="462" y="248" width="22" height="12" fill="#ffbd2e"/>
     <rect x="484" y="248" width="22" height="12" fill="#27c93f"/>
-    <rect x="506" y="248" width="22" height="12" fill="#4cc2ff"/>
+    <rect x="506" y="248" width="22" height="12" fill="#3fa0ff"/>
     <rect x="528" y="248" width="22" height="12" fill="#bc8cff"/>
-    <rect x="550" y="248" width="22" height="12" fill="#2b8fe0"/>
+    <rect x="550" y="248" width="22" height="12" fill="#1580ee"/>
     <rect x="572" y="248" width="22" height="12" fill="#c9d1d9"/>
     <set attributeName="opacity" to="1" begin="2.6s" fill="freeze"/>
   </g>
